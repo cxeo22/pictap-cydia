@@ -1,30 +1,18 @@
 Package: local.pictap
 Name: PicTap
-Version: 0.2.0
+Version: 1.0.0
 Architecture: iphoneos-arm
 Section: Tweaks
 Maintainer: PicTap <pictap@example.invalid>
-Depends: mobilesubstrate, firmware (>= 14.0), firmware (<< 15.0)
-Description: Double-tap an app with two fingers to choose a photo or restore its icon. Experimental arm64 and arm64e build for rootful iOS 14.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 9.0), firmware (<< 15.0)
+Conflicts: local.pictap.legacy
+Replaces: local.pictap.legacy
+Provides: local.pictap.legacy
+Description: Set a photo as an app icon. Double-tap in jiggle mode. Configure in Settings > PicTap. Experimental for rootful iOS 9-14.
 Tag: role::enduser
 Filename: ./pictap.deb
-Size: 18538
-MD5sum: f6c6e995b40ccade1b4fd396b9238319
-SHA1: 8c81e40754cf1d47609cd8f322df9bc6863b2e54
-SHA256: 52472c6d7c5672d3811c57e8ef940970b4ac8288721e79c65a38b331995291b2
-
-Package: local.pictap.legacy
-Name: PicTap Legacy
-Version: 0.1.0
-Architecture: iphoneos-arm
-Section: Tweaks
-Maintainer: PicTap <pictap@example.invalid>
-Depends: mobilesubstrate, firmware (>= 9.0), firmware (<< 10.0)
-Description: In jiggle mode, double-tap an app to choose a photo or restore its icon. Experimental iOS 9 build for armv7 and arm64.
-Tag: role::enduser
-Filename: ./pictap-legacy.deb
-Size: 18796
-MD5sum: dba9ffa729b56ac43638bc4270e6fb4a
-SHA1: 342d6bf7aeaea39e68047f20cc26d909880d2246
-SHA256: 29db1f708425dee3c464866b92f3918fb1829427f51db39216aab545f9672b95
+Size: 50768
+MD5sum: 0548f06c5fb80a3a43a06f20427f7fb6
+SHA1: 025c41ce8ab739dd64d27098a40d2543eefb6c8f
+SHA256: 936f4bb8247715eeaabae1bd56baed0c5fdea4d100f15d2be1c6004bbb7269f6
 
