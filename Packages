@@ -1,0 +1,15 @@
+Package: local.pictap
+Name: PicTap
+Version: 0.1.0
+Architecture: iphoneos-arm
+Section: Tweaks
+Maintainer: PicTap <pictap@example.invalid>
+Depends: mobilesubstrate, firmware (>= 14.0), firmware (<< 15.0)
+Description: Double-tap an app with two fingers to choose a photo or restore its icon. Experimental arm64 build for rootful iOS 14.
+Tag: role::enduser
+Filename: ./pictap.deb
+Size: 7684
+MD5sum: b3c8835c3be311cba7befa7d20dea33d
+SHA1: 4b2b9eafee9a53f6afa465a87d41c6338afe58ca
+SHA256: b6746e2997cdd339ae8183c0217d55f2a7cf2166fb80fcf5273dc8f68ca76477
+

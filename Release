@@ -1,0 +1,19 @@
+Origin: PicTap
+Label: PicTap
+Suite: stable
+Codename: pictap
+Architectures: iphoneos-arm
+Components: main
+Description: PicTap icons
+MD5Sum:
+ 9617e9495e943842e5c413d599a8ca7f 549 Packages
+ 1bfadf620b9f742e9e9ffbfbb9062ed8 410 Packages.gz
+ 2950f77d2e324d0cf84aed0ab3c602a4 447 Packages.bz2
+SHA1:
+ a77bce30ada2dec779c057658e1344a7b87a15cb 549 Packages
+ 7e0e3c5d1b2b65e1a7272bb48ee0a6068e036cd1 410 Packages.gz
+ 00aebc37bf896d8b75339df083d581b854c65284 447 Packages.bz2
+SHA256:
+ d1363262e99b50aa2830a39c6eb246bc723db352484048087afb2fffcdb6846e 549 Packages
+ 84e852c998160a55658f01937d87fc987d5ed0aa20cce6624b5add8e16ba6f4e 410 Packages.gz
+ f937e55778c8767816ed0cd94210dc78d731da052aacf7db4ba7ad434486746e 447 Packages.bz2
