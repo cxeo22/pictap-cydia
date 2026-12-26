@@ -13,3 +13,18 @@ MD5sum: f6c6e995b40ccade1b4fd396b9238319
 SHA1: 8c81e40754cf1d47609cd8f322df9bc6863b2e54
 SHA256: 52472c6d7c5672d3811c57e8ef940970b4ac8288721e79c65a38b331995291b2
 
+Package: local.pictap.legacy
+Name: PicTap Legacy
+Version: 0.1.0
+Architecture: iphoneos-arm
+Section: Tweaks
+Maintainer: PicTap <pictap@example.invalid>
+Depends: mobilesubstrate, firmware (>= 9.0), firmware (<< 10.0)
+Description: In jiggle mode, double-tap an app to choose a photo or restore its icon. Experimental iOS 9 build for armv7 and arm64.
+Tag: role::enduser
+Filename: ./pictap-legacy.deb
+Size: 18796
+MD5sum: dba9ffa729b56ac43638bc4270e6fb4a
+SHA1: 342d6bf7aeaea39e68047f20cc26d909880d2246
+SHA256: 29db1f708425dee3c464866b92f3918fb1829427f51db39216aab545f9672b95
+
