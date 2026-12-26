@@ -1,18 +1,18 @@
 Package: local.pictap
-Name: PicTap
-Version: 1.0.0
+Name: PicTap Studio
+Version: 2.0.0
 Architecture: iphoneos-arm
-Section: Tweaks
+Section: Utilities
 Maintainer: PicTap <pictap@example.invalid>
 Depends: mobilesubstrate, preferenceloader, firmware (>= 9.0), firmware (<< 15.0)
 Conflicts: local.pictap.legacy
 Replaces: local.pictap.legacy
 Provides: local.pictap.legacy
-Description: Set a photo as an app icon. Double-tap in jiggle mode. Configure in Settings > PicTap. Experimental for rootful iOS 9-14.
+Description: Home Screen app with photo icons, swipe animations, battery display, custom presets, wallpapers and community project links. Experimental for rootful iOS 9-14.
 Tag: role::enduser
 Filename: ./pictap.deb
-Size: 50768
-MD5sum: 0548f06c5fb80a3a43a06f20427f7fb6
-SHA1: 025c41ce8ab739dd64d27098a40d2543eefb6c8f
-SHA256: 936f4bb8247715eeaabae1bd56baed0c5fdea4d100f15d2be1c6004bbb7269f6
+Size: 165124
+MD5sum: 8452523fa705178e31f731de333c5a42
+SHA1: 9f47dddff2111d33b4c158d7beff791e98982fa4
+SHA256: 93695908d61bdce5389cab73dec4f29038e8fa121780972456ca36c59ca6365b
 
