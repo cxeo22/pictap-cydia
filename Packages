@@ -1,18 +1,18 @@
 Package: local.pictap
-Name: PicTap Studio
-Version: 2.0.1
+Name: Vanta
+Version: 3.0.0
 Architecture: iphoneos-arm
 Section: Utilities
-Maintainer: PicTap <pictap@example.invalid>
+Maintainer: Vanta <pictap@example.invalid>
 Depends: uikittools | uikittools-ng, mobilesubstrate, preferenceloader, firmware (>= 9.0), firmware (<< 15.0)
 Conflicts: local.pictap.legacy
 Replaces: local.pictap.legacy
 Provides: local.pictap.legacy
-Description: Home Screen app with photo icons, swipe animations, battery display, custom presets, wallpapers and community project links. Experimental for rootful iOS 9-14.
+Description: Formerly PicTap Studio. Includes photo icons, 12 native Cylinder Reborn effect adaptations, 16 more transitions and custom presets. Experimental for rootful iOS 9-14.
 Tag: role::enduser, purpose::uikit
-Filename: ./pictap-2.0.1.deb
-Size: 165616
-MD5sum: 21c853364e6ecf5447550a2f3b6ff16d
-SHA1: e0a1bebf75f051782c006a42490821f7ad8c78c6
-SHA256: dce507199153b78a1968840a3221b6af65502ff1d006b3d3fe3bfb93d8ccfa47
+Filename: ./vanta-3.0.0.deb
+Size: 200570
+MD5sum: 4cd140f9eff939a74366aaf7706b5378
+SHA1: 13d2f1b833e07e99ec2e22e4029a259a4232636f
+SHA256: 6194a84514270191a6f769e73443c18babc18e8c22a2cd28710c8852d7339006
 
