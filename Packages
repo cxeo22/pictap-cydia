@@ -1,18 +1,18 @@
 Package: local.pictap
 Name: PicTap Studio
-Version: 2.0.0
+Version: 2.0.1
 Architecture: iphoneos-arm
 Section: Utilities
 Maintainer: PicTap <pictap@example.invalid>
-Depends: mobilesubstrate, preferenceloader, firmware (>= 9.0), firmware (<< 15.0)
+Depends: uikittools | uikittools-ng, mobilesubstrate, preferenceloader, firmware (>= 9.0), firmware (<< 15.0)
 Conflicts: local.pictap.legacy
 Replaces: local.pictap.legacy
 Provides: local.pictap.legacy
 Description: Home Screen app with photo icons, swipe animations, battery display, custom presets, wallpapers and community project links. Experimental for rootful iOS 9-14.
-Tag: role::enduser
-Filename: ./pictap.deb
-Size: 165124
-MD5sum: 8452523fa705178e31f731de333c5a42
-SHA1: 9f47dddff2111d33b4c158d7beff791e98982fa4
-SHA256: 93695908d61bdce5389cab73dec4f29038e8fa121780972456ca36c59ca6365b
+Tag: role::enduser, purpose::uikit
+Filename: ./pictap-2.0.1.deb
+Size: 165616
+MD5sum: 21c853364e6ecf5447550a2f3b6ff16d
+SHA1: e0a1bebf75f051782c006a42490821f7ad8c78c6
+SHA256: dce507199153b78a1968840a3221b6af65502ff1d006b3d3fe3bfb93d8ccfa47
 
