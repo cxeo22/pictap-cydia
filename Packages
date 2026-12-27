@@ -1,6 +1,6 @@
 Package: local.pictap
 Name: Vanta
-Version: 3.1.0
+Version: 3.2.0
 Architecture: iphoneos-arm
 Section: Utilities
 Maintainer: Vanta <pictap@example.invalid>
@@ -8,11 +8,11 @@ Depends: uikittools | uikittools-ng, mobilesubstrate, preferenceloader, firmware
 Conflicts: local.pictap.legacy
 Replaces: local.pictap.legacy
 Provides: local.pictap.legacy
-Description: Formerly PicTap Studio. Includes photo icons, 12 native Cylinder Reborn effect adaptations, 16 more transitions and custom presets. Experimental for rootful iOS 9-14.
+Description: Restart SpringBoard once after updating. Vanta pauses its own effects and icon scaling when standalone Cylinder is present. Normal settings apply live. Experimental for rootful iOS 9-14.
 Tag: role::enduser, purpose::uikit
-Filename: ./vanta-3.1.0.deb
-Size: 219940
-MD5sum: 1b605d8ce76c6d730d310e201926f87e
-SHA1: 85be4d595848ba3ab3ae9790b4aa9b524e64c4dd
-SHA256: 411e0f86983c8fa8c9c8c9b11149abb41623e3cbf5a9f78cc9ebf62c4dc0b983
+Filename: ./vanta-3.2.0.deb
+Size: 234240
+MD5sum: 935d2fcc2918fb0a227e4cb39abf996f
+SHA1: 1c59195208950b7ab766b83cebd211da761a25df
+SHA256: ac112fb5af3795d470e3f25b92286d71d166fd85fdc578f041915938f75c80a3
 
