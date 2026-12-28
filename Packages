@@ -1,6 +1,6 @@
 Package: local.pictap
 Name: Vanta
-Version: 3.2.0
+Version: 3.3.0
 Architecture: iphoneos-arm
 Section: Utilities
 Maintainer: Vanta <pictap@example.invalid>
@@ -8,11 +8,11 @@ Depends: uikittools | uikittools-ng, mobilesubstrate, preferenceloader, firmware
 Conflicts: local.pictap.legacy
 Replaces: local.pictap.legacy
 Provides: local.pictap.legacy
-Description: Restart SpringBoard once after updating. Vanta pauses its own effects and icon scaling when standalone Cylinder is present. Normal settings apply live. Experimental for rootful iOS 9-14.
+Description: Restart SpringBoard once after updating. Automatic directory refresh and release downloads. Confirm package upgrades in Cydia. Normal settings apply live. Experimental for rootful iOS 9-14.
 Tag: role::enduser, purpose::uikit
-Filename: ./vanta-3.2.0.deb
-Size: 234240
-MD5sum: 935d2fcc2918fb0a227e4cb39abf996f
-SHA1: 1c59195208950b7ab766b83cebd211da761a25df
-SHA256: ac112fb5af3795d470e3f25b92286d71d166fd85fdc578f041915938f75c80a3
+Filename: ./vanta-3.3.0.deb
+Size: 248188
+MD5sum: 1ee9a85c412417cfd497faa27ceef5b8
+SHA1: d18349cb8adfa112bab1a193b7313e3ce637a5ce
+SHA256: ef803e3567f5132a2de39bc7c4a8d83881df655ce6311f692e3d86ec362726c6
 

@@ -1,19 +1,19 @@
-Origin: PicTap
+Origin: Vanta
 Label: Vanta
 Suite: stable
-Codename: pictap
+Codename: vanta
 Architectures: iphoneos-arm
 Components: main
 Description: Vanta for iOS
 MD5Sum:
- c4807561a3c3e6ac203069534db6ea6b 777 Packages
- 966b3fdcc8a47d0c3972f033e03df96b 525 Packages.gz
- f57028d94244aa685a0c20dd32f590eb 584 Packages.bz2
+ 239c0ef80d37f22645be8fa4ac97e3d1 780 Packages
+ 8fe1555df78cf551f59282944e33ac96 524 Packages.gz
+ c7b0ec78719bf53f05e120648e7b7b31 592 Packages.bz2
 SHA1:
- a347867eac1c35949454cfa4e719956a00f680fb 777 Packages
- 12240d9e892b391024a72dfa5094ff38ee7c7b07 525 Packages.gz
- 0685e766df4806bd972cfb83821b5d0998d8ab53 584 Packages.bz2
+ 2fdea936116b9f7f072d866409719c3d945938f0 780 Packages
+ 1ffa13a83c344176dea414af8de96147ab230f98 524 Packages.gz
+ 3ecb4f1203226e98142ccaa3dde530cd9d600555 592 Packages.bz2
 SHA256:
- e04a43629da0242f5c23ac3abcb3e3b35118900922c6dcab916ac19f89a6b723 777 Packages
- b255c8bb4fea40b423a2004856c272e7a6acdd59cfd2501b8519f2d1ec689bd3 525 Packages.gz
- 2f86f9048f79c5c959a4b12b9552cc74d670ed4b1f24af78d4582f54d88afb10 584 Packages.bz2
+ 7e7cf33129112f30db3448a56c4c6a1e62cf8fe426eee1f09f37fb15d9632662 780 Packages
+ 160998aaee31ff4a483e91cb5a3febbd98a3ccbe209ca732e449357c8b5a1466 524 Packages.gz
+ e15ae042cc458c020b61a01bc193087210550fdf1e43e1a744ed073e38ba4317 592 Packages.bz2
