@@ -16,3 +16,33 @@ MD5sum: 98514a2fd40c6e989524864add9c47bb
 SHA1: 7ad35f935b2669579b05301455baad34c8d95a57
 SHA256: 488538195ac5e875b3fd1c4981263ba3fd992bd3587804d8ed6f63ba283d047a
 
+Package: local.vanta.pocket.classic
+Name: Vanta Pocket Classic
+Version: 4.0.1
+Architecture: iphoneos-arm
+Section: Utilities
+Maintainer: Vanta <pictap@example.invalid>
+Depends: firmware (>= 4.0), firmware (<< 9.0), uikittools | uikittools-ng
+Description: Experimental standalone app for iOS 4-8 (classic). Search converters, wallpapers and external projects. No SpringBoard tweaks.
+Tag: role::enduser, purpose::uikit
+Filename: ./pocket-classic-4.0.1.deb
+Size: 72962
+MD5sum: 7625df9144edad17872af06a0525f3b6
+SHA1: 1fdab2413875ed395472866e805bc584606785a9
+SHA256: f9e0e380fa1ce3a42a8103d127b177f4eaa6fcad44557e3da59ab4d3b9a3dc51
+
+Package: local.vanta.pocket.modern
+Name: Vanta Pocket Modern
+Version: 4.0.1
+Architecture: iphoneos-arm
+Section: Utilities
+Maintainer: Vanta <pictap@example.invalid>
+Depends: firmware (>= 15.0), uikittools | uikittools-ng
+Description: Experimental standalone app for iOS 15+ (rootful). Search converters, wallpapers and external projects. No SpringBoard tweaks.
+Tag: role::enduser, purpose::uikit
+Filename: ./pocket-rootful-4.0.1.deb
+Size: 50654
+MD5sum: 8dc0874ac59e2171ebf2a4ce4c0268c7
+SHA1: bf760ea0c4af6c561ccc2be1d6223b6d30debdda
+SHA256: 7a659e363a3e8c9b10f486e1ed710d0ac543edef0894536126b587f6f2927856
+

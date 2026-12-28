@@ -1,0 +1,19 @@
+Origin: Vanta
+Label: Vanta
+Suite: stable
+Codename: vanta
+Architectures: iphoneos-arm64
+Components: main
+Description: Vanta for iOS
+MD5Sum:
+ 40798cad4d75d7282c75b99aeade6f85 611 Packages
+ 1c41fde9ff8012169e72b83eb29d0e1f 449 Packages.gz
+ ac2feaa3ce8df6135ada2d2d12fffaa9 494 Packages.bz2
+SHA1:
+ 6b1555213dd9752b99eeaebd432976c6ad97dcd3 611 Packages
+ 01463d3fef290ec5dfc31f92df8854a5f9f83f40 449 Packages.gz
+ cde61631226b277492becd7413565d526b932739 494 Packages.bz2
+SHA256:
+ 13283325d1dfb8f6024899c19347afa3207327fb99d538f74590bc5cc38b60ae 611 Packages
+ 21ac2b16444ff71e555fe2007d49c1b8eff1da21e8f2169a171e50f1f3b99e17 449 Packages.gz
+ 96a215ac08eaceb7e943ab7381bb9dbb969df7215f926dd801aadd14d0c47e7d 494 Packages.bz2

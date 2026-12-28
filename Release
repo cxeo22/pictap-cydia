@@ -6,14 +6,14 @@ Architectures: iphoneos-arm
 Components: main
 Description: Vanta for iOS
 MD5Sum:
- 4fc21eb1083cd38006f9536a5b7adf8d 790 Packages
- e64071abad787eb3d382282e014a4446 530 Packages.gz
- e2484ecfa73ade3fbc7b069296e7277c 601 Packages.bz2
+ ffcc7373d03de1665f47cd653bb1b476 2024 Packages
+ 14c0bef83793a10fca1756082cdc4f9a 899 Packages.gz
+ ee542522160af78774ad60570439ab5e 1036 Packages.bz2
 SHA1:
- afa4bff07c6e3e7b03d75cdad14a437aa9dc0f2f 790 Packages
- 2910ef54b90e41c1f5dab1346400ae6fdccfe5f4 530 Packages.gz
- f131163f0bfe14b081bdc1409ef59829653b8930 601 Packages.bz2
+ fda3916e8caec9b6dcb6e52f017a5d6c0884d050 2024 Packages
+ 40ef21a1270e72cc9bafccb3633a6dc20d925ff8 899 Packages.gz
+ 14e41e1a863dd7e5b1b9bef2010eb250a677add1 1036 Packages.bz2
 SHA256:
- 5148a8b51b24a4c5759a91ec07f54644616384aa7c586facc09ed3e2dfbabd7c 790 Packages
- 67218cf3fe16174b53e677cba05974e26d187f286529dd51d557dc4d5158b83a 530 Packages.gz
- 2be2850e1fb27353b1f3e644dcef5d8a7f3fb62939ea1d511762d037b52cbc12 601 Packages.bz2
+ de2d05352a5f6cb4eacccde7c63ef3e75038a23c76f299e9a46cce324757085d 2024 Packages
+ 08020c2106d906540c8693c58973ead63e1cc020dbb06d3bca8f3148dce9be05 899 Packages.gz
+ 8269f58abb8829f499f91fd0451f0c5dec9d77c015719a59e76b2a203da0aab6 1036 Packages.bz2

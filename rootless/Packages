@@ -1,0 +1,15 @@
+Package: local.vanta.pocket.modern
+Name: Vanta Pocket Modern
+Version: 4.0.1
+Architecture: iphoneos-arm64
+Section: Utilities
+Maintainer: Vanta <pictap@example.invalid>
+Depends: firmware (>= 15.0), uikittools | uikittools-ng
+Description: Experimental standalone app for iOS 15+ (rootless). Search converters, wallpapers and external projects. No SpringBoard tweaks.
+Tag: role::enduser, purpose::uikit
+Filename: ./pocket-rootless-4.0.1.deb
+Size: 50668
+MD5sum: 8b52deb157fcd583308fe2ee61786105
+SHA1: d7a187f266b523d42ff41f4e3d5848da149f806a
+SHA256: b8d75c9ca73a801bbcbc74f9deca039adc87ecba8720f55ace87a8910cde2ea9
+
