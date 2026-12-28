@@ -1,0 +1,6 @@
+Packages text eol=lf
+Release text eol=lf
+*.deb binary
+*.bz2 binary
+*.gz binary
+updates.json text eol=lf
