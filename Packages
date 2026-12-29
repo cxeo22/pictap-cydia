@@ -46,3 +46,18 @@ MD5sum: 8dc0874ac59e2171ebf2a4ce4c0268c7
 SHA1: bf760ea0c4af6c561ccc2be1d6223b6d30debdda
 SHA256: 7a659e363a3e8c9b10f486e1ed710d0ac543edef0894536126b587f6f2927856
 
+Package: local.vanta.classic
+Name: Vanta Classic Studio
+Version: 6.0.0
+Architecture: iphoneos-arm
+Section: Tweaks
+Maintainer: Vanta <pictap@example.invalid>
+Depends: firmware (>= 6.0), firmware (<< 9.0), mobilesubstrate, uikittools | uikittools-ng
+Description: Experimental Home Screen controls for rootful iOS 6-8. Restart SpringBoard once, open Vanta Classic and turn on Enable Vanta. Keep Pocket for wallpapers and tools. Physical-device support unverified.
+Tag: role::enduser, purpose::uikit
+Filename: ./vanta-classic-6.0.0.deb
+Size: 103790
+MD5sum: 2464fad0da2371f64650a0182c4092b7
+SHA1: 6b05abc5f2ead85516006f0883d5ec81c243a439
+SHA256: feb5f651eb6c22cce91cba71dad55ee1ce4c99c898bcd83e3e131faf426f274a
+
